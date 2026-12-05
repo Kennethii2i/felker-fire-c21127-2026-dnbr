@@ -1,12 +1,14 @@
 # Felker Fire（C21127）焼失候補と暫定焼損度の評価（2026年）
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kennethii2i/felker-fire-c21127-2026-dnbr/blob/main/wildfire_analysis.ipynb)
+
 初学者向けの約30分の演習です。2026年7月6日を基準に、8月20日と9月16日のSentinel-2 L2A画像を比べます。対象はBC Wildfire Serviceの公式火災範囲と周囲5 kmです。自然色・疑似カラーからNBR、dNBR、暫定5段階分類、閾値別の焼失候補面積までをNotebookで計算します。
 
 ## 実行方法
 
 ### Google Colab
 
-1. Colabで［ファイル］→［ノートブックをアップロード］を選び、**`wildfire_analysis.ipynb` だけ**をアップロードします。
+1. ページ冒頭の **Open in Colab** ボタンをクリックし、GitHub上のNotebookを開きます。
 2. ［ランタイム］→［すべてのセルを実行］を選びます。[Google ColabのNotebook読み込みとランタイムの説明](https://research.google.com/colaboratory/faq.html#using-colab)
 
 画像・品質情報・公式火災範囲はNotebookに内蔵されています。「内蔵データ」の節は折りたたんだまま実行できます。配布版には実行済みの図表と集計結果も保存してあります。
